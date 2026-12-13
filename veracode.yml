@@ -29,9 +29,9 @@ veracode_static_scan:
       trigger: true
 veracode_sca_scan:
   push:
-    trigger: true
+    trigger: false
     branches_to_run:
-      - master
+      - '*'
     branches_to_exclude:
       - branch-1
   pull_request:
